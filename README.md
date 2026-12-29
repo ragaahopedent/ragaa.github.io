@@ -6,7 +6,7 @@ The public website of Ragaa, in English (`index.html`) and Arabic (`ar/index.htm
 
 1. In this repository, open Settings, then Pages. Enter the domain under "Custom domain".
 2. At the domain provider, add the DNS records that GitHub shows.
-3. Replace `https://ragaahopedent.github.io/` with the new address in `index.html`, `ar/index.html`, `robots.txt` and `sitemap.xml`.
+3. Replace `https://ragaahopedent.github.io/ragaa.github.io/` with the new address in `index.html`, `ar/index.html`, `robots.txt` and `sitemap.xml`. In `404.html`, replace `/ragaa.github.io/` with `/`.
 
 ## Licences
 
